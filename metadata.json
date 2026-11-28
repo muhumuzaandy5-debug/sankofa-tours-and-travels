@@ -1,0 +1,6 @@
+{
+  "name": "Sankofa Tours & Travel",
+  "description": "Bespoke Rwenzori Mountain expeditions and luxury East Africa journeys from Uganda's Mountains of the Moon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
